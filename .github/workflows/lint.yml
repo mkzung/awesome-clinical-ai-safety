@@ -39,8 +39,8 @@ jobs:
             --skip-missing
             --cache
             --max-cache-age 14d
-            --accept 200,206,301,302,303,307,308,403,429
+            --accept 200,202,206,301,302,303,307,308,403,429
             --exclude-path .git
-            --exclude '^https?://(www\.)?(jamanetwork|nejm|sciencemag|science\.org|ukbiobank|openai|thelancet|bmj|medrxiv|himss|amia|mayoclinicplatform)\.'
+            --exclude '^https?://(www\.)?(jamanetwork|nejm|sciencemag|science\.org|ukbiobank|openai|thelancet|bmj|medrxiv|himss|amia|mayoclinicplatform|chilconference)\.'
             './**/*.md'
           fail: true

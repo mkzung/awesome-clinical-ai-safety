@@ -26,9 +26,9 @@ Maintained by [Max Gorbuk](https://github.com/mkzung) - sibling list to [clinica
 
 ## Regulatory and Standards
 
-- [FDA Software as a Medical Device (SaMD)](https://www.fda.gov/medical-devices/digital-health-center-excellence/software-medical-device-samd) - Central hub for U.S. SaMD guidance, including clinical evaluation and risk categorization documents.
-- [FDA AI in Software as a Medical Device](https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-software-medical-device) - Hub page covering the AI/ML SaMD Action Plan, GMLP guiding principles, and transparency guidance.
-- [FDA Good Machine Learning Practice Guiding Principles](https://www.fda.gov/medical-devices/software-medical-device-samd/good-machine-learning-practice-medical-device-development-guiding-principles) - Joint FDA, Health Canada, and MHRA principles for GMLP across the ML lifecycle.
+- [FDA Digital Health Center of Excellence](https://www.fda.gov/medical-devices/digital-health-center-excellence) - Central hub for U.S. SaMD guidance, AI/ML action plans, and clinical evaluation documents.
+- [FDA Artificial Intelligence and Medical Products](https://www.fda.gov/science-research/science-and-research-special-topics/artificial-intelligence-and-medical-products) - Cross-center hub covering AI/ML SaMD policy, GMLP principles, and predetermined change control plans.
+- [FDA Good Machine Learning Practice Guiding Principles (PDF)](https://www.fda.gov/media/153486/download) - Joint FDA, Health Canada, and MHRA principles for GMLP across the ML lifecycle.
 - [EU AI Act Regulation 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) - Horizontal AI law; medical AI generally falls under the high-risk regime via the MDR/IVDR route.
 - [EU Medical Device Regulation 2017/745](https://eur-lex.europa.eu/eli/reg/2017/745/oj/eng) - The CE-marking regime that software-as-a-medical-device in Europe must clear.
 - [European Health Data Space](https://digital-strategy.ec.europa.eu/en/policies/european-health-data-space) - EU framework for secondary use of health data and cross-border interoperability of EHRs.
