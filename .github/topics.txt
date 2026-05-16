@@ -1,0 +1,8 @@
+awesome
+awesome-list
+clinical-ai
+medical-ai
+ai-safety
+healthtech
+fhir
+llm-evaluation
