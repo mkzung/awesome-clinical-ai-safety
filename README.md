@@ -47,6 +47,8 @@ Maintained by [Max Gorbuk](https://github.com/mkzung) - sibling list to [clinica
 - [Stanford HELM](https://crfm.stanford.edu/helm/) - Open framework for holistic LLM evaluation with reproducible scenarios and leaderboards.
 - [MedHELM](https://crfm.stanford.edu/helm/medhelm/latest/) - Clinician-validated extension covering 35 medical benchmarks across 5 task categories.
 - [MedPerf](https://www.medperf.org/) - MLCommons benchmarking platform for federated evaluation of medical models on real hospital data.
+- [MedFailBench](https://github.com/goktugozkanmd/MedFailBench) — Clinician-authored benchmark of 160 failure-mode cases (diagnostic, pharmacovigilance, escalation, triage) for evaluating clinical safety failures in LLMs, with structured rubrics and scoring.
+- [Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai) — UK AISI open-source evaluation framework for AI safety, supporting custom scorers, solvers, and sandboxed execution.
 
 ## Datasets
 
