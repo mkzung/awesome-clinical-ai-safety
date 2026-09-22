@@ -84,6 +84,7 @@ Maintained by [Max Gorbuk](https://github.com/mkzung) - sibling list to [clinica
 - [Deploying a Mortality Model at Stanford (npj Digital Medicine 2020)](https://www.nature.com/articles/s41746-020-0221-y) - Write-up of integrating a mortality prediction model into palliative-care referral workflows.
 - [Diabetic Retinopathy AI in Thai Clinics (Beede et al., 2020)](https://www.nature.com/articles/s41591-019-0548-6) - Google Health field study of why a screening model with strong lab metrics underperformed in deployed clinics.
 - [Prospective Validation of a Sepsis Algorithm (Adams et al., Nature Medicine 2022)](https://www.nature.com/articles/s41591-022-01981-2) - Multi-site evaluation showing how alert design and integration affect sepsis bundle adherence.
+- [Signed, Independently Verifiable Receipts for Data Transfers Between Clinical Systems](https://allowly.ai/papers/signed-receipts-at-the-seam/) - Vendor-authored July 2026 draft reporting a synthetic FHIR-to-EDC implementation with per-transfer checks and offline-verifiable signed decision records.
 
 ## Safety, Bias and Fairness
 
