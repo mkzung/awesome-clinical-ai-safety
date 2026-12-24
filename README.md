@@ -81,9 +81,9 @@ Maintained by [Max Gorbuk](https://github.com/mkzung) - sibling list to [clinica
 
 - [Sepsis Watch at Duke (DIHI)](https://dihi.org/project/sepsiswatch/) - Project page for the Duke deep-learning sepsis early-warning system deployed in the ED.
 - [Mayo Clinic Platform](https://www.mayoclinicplatform.org/) - Mayo Clinic deployment platform for AI partners with de-identified data and federated validation.
-- [Deploying a Mortality Model at Stanford (npj Digital Medicine 2020)](https://www.nature.com/articles/s41746-020-0221-y) - Write-up of integrating a mortality prediction model into palliative-care referral workflows.
-- [Diabetic Retinopathy AI in Thai Clinics (Beede et al., 2020)](https://www.nature.com/articles/s41591-019-0548-6) - Google Health field study of why a screening model with strong lab metrics underperformed in deployed clinics.
-- [Prospective Validation of a Sepsis Algorithm (Adams et al., Nature Medicine 2022)](https://www.nature.com/articles/s41591-022-01981-2) - Multi-site evaluation showing how alert design and integration affect sepsis bundle adherence.
+- [Deploying a Mortality Model at Stanford (Avati et al., 2018)](https://doi.org/10.1186/s12911-018-0677-8) - Write-up of integrating a mortality prediction model into palliative-care referral workflows.
+- [Diabetic Retinopathy AI in Thai Clinics (Beede et al., 2020)](https://doi.org/10.1145/3313831.3376718) - Google Health field study of why a screening model with strong lab metrics underperformed in deployed clinics.
+- [Prospective Validation of a Sepsis Algorithm (Adams et al., Nature Medicine 2022)](https://www.nature.com/articles/s41591-022-01894-0) - Multi-site evaluation showing how alert design and integration affect sepsis bundle adherence.
 
 ## Safety, Bias and Fairness
 
