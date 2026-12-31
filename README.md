@@ -109,6 +109,7 @@ Maintained by [Max Gorbuk](https://github.com/mkzung) - sibling list to [clinica
 - [Microsoft Azure FHIR Quickstart](https://learn.microsoft.com/en-us/azure/healthcare-apis/fhir/get-started-with-fhir) - Step-by-step tutorial for deploying a FHIR service and ingesting clinical data.
 - [Google Cloud Healthcare API FHIR Tutorials](https://cloud.google.com/healthcare-api/docs/tutorials) - Hands-on guides for FHIR store provisioning, BigQuery streaming, and de-identification.
 - [MIT 6.S897 Course Notebooks](https://mlhc19mit.github.io/) - Companion notebooks for the MIT Machine Learning for Healthcare course covering risk stratification and survival models.
+- [FactNotebook and PubMedQA evidence reconstruction](https://github.com/neomundi-io/use-case-factnotebook-pubmedqa) — A worked pilot showing how to reconstruct the evidence behind answers to biomedical literature questions.
 
 ## Reading and Courses
 
